@@ -12,7 +12,8 @@ public class Calculator {
             System.out.println("1. Addition");
             System.out.println("2. Subtraction");
             System.out.println("3. Multiplication");
-            System.out.println("4. Exit");
+	    System.out.println("4. Division");
+            System.out.println("5. Exit");
 
             System.out.print("Enter your choice: ");
             choice = sc.nextInt();
@@ -36,8 +37,15 @@ public class Calculator {
                     case 3:
                         System.out.println("Result: " + (a * b));
                         break;
+		    case 4:
+   			if (b != 0) {
+        			System.out.println("Result: " + (a / b));
+    			} else {
+        			System.out.println("Cannot divide by zero!");
+    			}
+    			break;
                 }
-            } else if (choice == 4) {
+            } else if (choice == 5) {
                 System.out.println("Calculator closed. Goodbye!");
             } else {
                 System.out.println("Invalid choice! Try again.");
